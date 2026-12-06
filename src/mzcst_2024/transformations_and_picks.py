@@ -194,7 +194,7 @@ class WCS:
         ]
         cmd: str = NEW_LINE.join(sCommand)
         modeler.add_to_history(f"set wcs properties: {self.name}", cmd)
-        _logger.info("current WCS is set to %s", f"{str(self)}")
+        _logger.info("current WCS is set to %s", f"{self}")
         return self
 
 
